@@ -1,0 +1,47 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  /* צבע רקע יוקרה שקטה (Greige) */
+  background-color: #F0EBE6;
+  
+  /* מירכוז הקנבס באמצע המסך */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden; /* מניעת גלילה */
+}
+
+/* עיצוב הקנבס עצמו */
+canvas {
+  display: block;
+  border-radius: 12px; /* פינות עגולות */
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1); /* צל עדין */
+}
+
+/* עיצוב כפתורים שנוצרים ב-P5 */
+button {
+  font-family: inherit;
+  font-size: 16px;
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 10px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  color: #555;
+}
+
+button:hover {
+  background-color: #fff0f5; /* ורדרד עדין */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+input[type="file"] {
+    margin-top: 20px;
+    font-size: 14px;
+}
